@@ -1,0 +1,131 @@
+id_filial,nome_unidade,codigo_erp_unidade,id_lote,nome_item,unidade_medida,saldo_lote,estoque_minimo,dias_para_vencer,valor_total_lote_reais,status_estoque,alerta_vencido
+1,Cozinha Central Recife Antigo,IND-01,EST-0001,File de Frango Congelado,KG,66.0,60.0,29,1247.4,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0002,File de Frango Congelado,KG,81.0,60.0,54,1530.9,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0003,Acem Bovino Congelado,KG,55.0,50.0,3,1809.5,vencendo,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0004,Acem Bovino Congelado,KG,25.0,50.0,63,822.5,baixo,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0005,Coxa com Sobrecoxa,KG,49.5,45.0,47,663.3,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0006,Coxa com Sobrecoxa,KG,60.75,45.0,72,814.05,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0007,Carne Moida Congelada,KG,44.0,40.0,56,946.0,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0008,Carne Moida Congelada,KG,54.0,40.0,81,1161.0,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0009,Charque Dianteira,KG,27.5,25.0,65,1124.75,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0010,Charque Dianteira,KG,33.75,25.0,90,1380.38,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0011,Arroz Parboilizado 1kg,KG,132.0,120.0,74,805.2,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0012,Arroz Parboilizado 1kg,KG,162.0,120.0,99,988.2,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0013,Feijao Carioca,KG,88.0,80.0,83,668.8,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0014,Feijao Carioca,KG,108.0,80.0,108,820.8,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0015,Acucar Cristal 1kg,KG,55.0,50.0,92,244.75,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0016,Acucar Cristal 1kg,KG,67.5,50.0,117,300.38,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0017,Farinha de Mandioca,KG,38.5,35.0,101,261.8,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0018,Farinha de Mandioca,KG,47.25,35.0,126,321.3,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0019,Azeite Composto,UN,6.6,6.0,-1,587.4,vencido,true
+1,Cozinha Central Recife Antigo,IND-01,EST-0020,Azeite Composto,UN,8.1,6.0,135,720.9,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0021,Extrato de Tomate 1kg,UN,19.8,18.0,119,235.62,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0022,Extrato de Tomate 1kg,UN,0.0,18.0,24,289.17,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0023,Caldo de Galinha 1kg,UN,11.0,10.0,128,203.5,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0024,Caldo de Galinha 1kg,UN,13.5,10.0,33,249.75,normal,false
+1,Cozinha Central Recife Antigo,IND-01,EST-0025,Cafe Tradicional 250g,UN,26.4,24.0,-4,322.08,vencido,true
+1,Cozinha Central Recife Antigo,IND-01,EST-0026,Cafe Tradicional 250g,UN,32.4,24.0,42,395.28,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0027,File de Frango Congelado,KG,66.0,60.0,40,1247.4,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0028,File de Frango Congelado,KG,81.0,60.0,65,1530.9,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0029,Acem Bovino Congelado,KG,55.0,50.0,-4,1809.5,vencido,true
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0030,Acem Bovino Congelado,KG,67.5,50.0,74,2220.75,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0031,Coxa com Sobrecoxa,KG,49.5,45.0,58,663.3,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0032,Coxa com Sobrecoxa,KG,60.75,45.0,83,814.05,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0033,Carne Moida Congelada,KG,44.0,40.0,67,946.0,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0034,Carne Moida Congelada,KG,54.0,40.0,92,1161.0,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0035,Charque Dianteira,KG,27.5,25.0,1,1124.75,vencendo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0036,Charque Dianteira,KG,16.25,25.0,101,664.63,baixo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0037,Arroz Parboilizado 1kg,KG,132.0,120.0,85,805.2,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0038,Arroz Parboilizado 1kg,UN,162.0,120.0,110,988.2,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0039,Feijao Carioca,KG,88.0,80.0,94,668.8,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0040,Feijao Carioca,KG,108.0,80.0,119,820.8,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0041,Acucar Cristal 1kg,KG,55.0,50.0,4,244.75,vencendo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0042,Acucar Cristal 1kg,KG,17.5,50.0,128,77.88,baixo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0043,Farinha de Mandioca,KG,38.5,35.0,112,261.8,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0044,Farinha de Mandioca,KG,47.25,35.0,137,321.3,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0045,Azeite Composto,UN,6.6,6.0,121,587.4,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0046,Azeite Composto,UN,8.1,6.0,26,720.9,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0047,Extrato de Tomate 1kg,UN,19.8,18.0,1,235.62,vencendo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0048,Extrato de Tomate 1kg,UN,9.0,18.0,35,107.1,baixo,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0049,Caldo de Galinha 1kg,UN,11.0,10.0,19,203.5,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0050,Caldo de Galinha 1kg,UN,13.5,10.0,44,249.75,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0051,Cafe Tradicional 250g,UN,26.4,24.0,28,322.08,normal,false
+2,Cozinha Satelite Complexo Suape,IND-01,EST-0052,Cafe Tradicional 250g,UN,32.4,24.0,53,395.28,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0053,File de Frango Congelado,KG,66.0,60.0,51,1247.4,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0054,File de Frango Congelado,KG,81.0,60.0,76,1530.9,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0055,Acem Bovino Congelado,KG,55.0,50.0,60,1809.5,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0056,Acem Bovino Congelado,KG,67.5,50.0,85,2220.75,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0057,Coxa com Sobrecoxa,KG,49.5,45.0,69,663.3,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0058,Coxa com Sobrecoxa,KG,60.75,45.0,94,814.05,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0059,Carne Moida Congelada,KG,44.0,40.0,78,946.0,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0060,Carne Moida Congelada,KG,54.0,40.0,103,1161.0,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0061,Charque Dianteira,KG,27.5,25.0,87,1124.75,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0062,Charque Dianteira,KG,33.75,25.0,112,1380.38,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0063,Arroz Parboilizado 1kg,KG,132.0,120.0,96,805.2,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0064,Arroz Parboilizado 1kg,KG,162.0,120.0,121,988.2,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0065,Feijao Carioca,KG,88.0,80.0,105,668.8,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0066,Feijao Carioca,KG,108.0,80.0,130,820.8,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0067,Acucar Cristal 1kg,KG,55.0,50.0,-1,244.75,vencido,true
+3,Unidade Polo Caruaru,ESC-03,EST-0068,Acucar Cristal 1kg,KG,67.5,50.0,19,300.38,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0069,Farinha de Mandioca,KG,38.5,35.0,123,261.8,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0070,Farinha de Mandioca,KG,47.25,35.0,28,321.3,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0071,Azeite Composto,UN,6.6,6.0,132,587.4,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0072,Azeite Composto,UN,8.1,6.0,37,720.9,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0073,Extrato de Tomate 1kg,UN,19.8,18.0,-4,235.62,vencido,true
+3,Unidade Polo Caruaru,ESC-03,EST-0074,Extrato de Tomate 1kg,UN,24.3,18.0,46,289.17,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0075,Caldo de Galinha 1kg,UN,11.0,10.0,30,203.5,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0076,Caldo de Galinha 1kg,UN,13.5,10.0,55,249.75,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0077,Cafe Tradicional 250g,UN,26.4,24.0,39,322.08,normal,false
+3,Unidade Polo Caruaru,ESC-03,EST-0078,Cafe Tradicional 250g,UN,32.4,24.0,64,395.28,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0079,File de Frango Congelado,KG,66.0,60.0,62,1247.4,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0080,File de Frango Congelado,KG,81.0,60.0,87,1530.9,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0081,Acem Bovino Congelado,KG,55.0,50.0,71,1809.5,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0082,Acem Bovino Congelado,KG,67.5,50.0,96,2220.75,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0083,Coxa com Sobrecoxa,KG,49.5,45.0,1,663.3,vencendo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0084,Coxa com Sobrecoxa,KG,29.25,45.0,105,391.95,baixo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0085,Carne Moida Congelada,KG,44.0,40.0,89,946.0,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0086,Carne Moida Congelada,KG,54.0,40.0,114,1161.0,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0087,Charque Dianteira,KG,27.5,25.0,98,1124.75,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0088,Charque Dianteira,KG,33.75,25.0,123,1380.38,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0089,Arroz Parboilizado 1kg,KG,132.0,120.0,4,805.2,vencendo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0090,Arroz Parboilizado 1kg,KG,42.0,120.0,132,256.2,baixo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0091,Feijao Carioca,KG,88.0,80.0,116,668.8,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0092,Feijao Carioca,KG,108.0,80.0,21,820.8,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0093,Acucar Cristal 1kg,KG,55.0,50.0,125,244.75,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0094,Acucar Cristal 1kg,KG,67.5,50.0,30,300.38,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0095,Farinha de Mandioca,KG,38.5,35.0,1,261.8,vencendo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0096,Farinha de Mandioca,KG,17.5,35.0,39,119.0,baixo,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0097,Azeite Composto,UN,0.0,6.0,23,587.4,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0098,Azeite Composto,UN,8.1,6.0,48,720.9,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0099,Extrato de Tomate 1kg,UN,19.8,18.0,32,235.62,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0100,Extrato de Tomate 1kg,UN,24.3,18.0,57,289.17,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0101,Caldo de Galinha 1kg,UN,11.0,10.0,41,203.5,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0102,Caldo de Galinha 1kg,UN,13.5,10.0,66,249.75,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0103,Cafe Tradicional 250g,UN,26.4,24.0,50,322.08,normal,false
+4,Unidade Vale Petrolina,HOSP-02,EST-0104,Cafe Tradicional 250g,UN,32.4,24.0,75,395.28,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0105,File de Frango Congelado,KG,66.0,60.0,73,1247.4,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0106,File de Frango Congelado,KG,81.0,60.0,98,1530.9,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0107,Acem Bovino Congelado,KG,55.0,50.0,82,1809.5,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0108,Acem Bovino Congelado,KG,67.5,50.0,107,2220.75,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0109,Coxa com Sobrecoxa,KG,49.5,45.0,91,663.3,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0110,Coxa com Sobrecoxa,KG,60.75,45.0,116,814.05,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0111,Carne Moida Congelada,KG,44.0,40.0,100,946.0,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0112,Carne Moida Congelada,KG,54.0,40.0,125,1161.0,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0113,Charque Dianteira,KG,27.5,25.0,109,1124.75,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0114,Charque Dianteira,KG,33.75,25.0,134,1380.38,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0115,Arroz Parboilizado 1kg,KG,132.0,120.0,-1,805.2,vencido,true
+5,Refeitorio Industrial Vitoria,IND-01,EST-0116,Arroz Parboilizado 1kg,KG,162.0,120.0,23,988.2,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0117,Feijao Carioca,KG,88.0,80.0,127,668.8,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0118,Feijao Carioca,KG,108.0,80.0,32,820.8,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0119,Acucar Cristal 1kg,KG,55.0,50.0,136,244.75,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0120,Acucar Cristal 1kg,KG,67.5,50.0,41,300.38,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0121,Farinha de Mandioca,KG,38.5,35.0,-4,261.8,vencido,true
+5,Refeitorio Industrial Vitoria,IND-01,EST-0122,Farinha de Mandioca,KG,47.25,35.0,50,321.3,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0123,Azeite Composto,UN,6.6,6.0,34,587.4,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0124,Azeite Composto,UN,8.1,6.0,59,720.9,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0125,Extrato de Tomate 1kg,UN,19.8,18.0,43,235.62,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0126,Extrato de Tomate 1kg,UN,24.3,18.0,68,289.17,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0127,Caldo de Galinha 1kg,UN,11.0,10.0,5,203.5,vencendo,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0128,Caldo de Galinha 1kg,UN,6.5,10.0,77,120.25,baixo,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0129,Cafe Tradicional 250g,UN,26.4,24.0,61,322.08,normal,false
+5,Refeitorio Industrial Vitoria,IND-01,EST-0130,Cafe Tradicional 250g,UN,32.4,24.0,86,395.28,normal,false
