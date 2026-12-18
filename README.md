@@ -6,7 +6,7 @@
 
 ---
 
-> **Em uma frase:** transformar os registros isolados de compras, consumo e descarte de uma operação de alimentação coletiva em um diagnóstico que mostra **onde, por que e com qual insumo** o CMV estoura e o desperdício passa do limite.
+> **Em uma frase:** transformar os registros isolados de compras, estoque, consumo, faturamento, termometria e descarte de uma operação de alimentação coletiva em um diagnóstico que mostra **onde, por que e com qual insumo** o CMV estoura, o desperdício passa do limite e há risco de ruptura.
 
 ---
 
@@ -14,12 +14,12 @@
 
 1. [O problema](#1-o-problema)
 2. [Como o projeto está organizado](#2-como-o-projeto-está-organizado)
-3. [O que os dados mostram](#3-o-que-os-dados-mostram)
+3. [Tratamento e reorganização dos dados](#3-tratamento-e-reorganização-dos-dados)
 4. [Por onde agir primeiro](#4-por-onde-agir-primeiro)
 5. [Decisões técnicas](#5-decisões-técnicas)
 6. [Estrutura do repositório](#6-estrutura-do-repositório)
 7. [Como reproduzir](#7-como-reproduzir)
-8. [Dados de entrada](#8-dados-de-entrada)
+8. [Dados de entrada (base tratada)](#8-dados-de-entrada-base-tratada)
 9. [Limitações e cuidados](#9-limitações-e-cuidados)
 10. [Equipe](#10-equipe)
 
@@ -27,9 +27,9 @@
 
 ## 1. O problema
 
-O GastroCore ERP registra tudo o que é comprado e tudo o que vai para o lixo, pesado na balança. Mas esses dados vivem isolados: a diretoria sabe que está perdendo dinheiro (CMV acima do orçado) e jogando comida fora (descarte acima do aceitável), e os relatórios atuais não dizem **onde**, **por quê** nem **com qual ingrediente**.
+O GastroCore ERP registra compras, estoque, consumo, cardápios, aferições térmicas e descartes de uma operação de alimentação coletiva. Quando essas fontes ficam isoladas, a gestão enxerga o sintoma (CMV elevado, perdas ou ruptura), mas não consegue cruzar **onde**, **por quê** e **com qual insumo** o problema acontece.
 
-**Pergunta principal.** Quais padrões de consumo, cardápios e tipologias de cozinha mais geram distorção no CMV e descarte excessivo, separando *sobra limpa* de *resto-ingesto*?
+**Pergunta principal.** Quais padrões de consumo, cardápios, compras e tipologias de cozinha mais geram distorção no CMV e descarte excessivo, separando *sobra limpa* de *resto-ingesto*?
 
 **Variável-alvo: `dia_nao_conforme`**, no grão *dia × filial × turno*:
 
@@ -54,13 +54,13 @@ O GastroCore ERP registra tudo o que é comprado e tudo o que vai para o lixo, p
 
 Seis entregas encadeadas, na ordem do CRISP-DM: entender o negócio, conhecer os dados, prepará-los, explorá-los e comunicar o resultado.
 
-```
-CSVs originais (dados_brutos)
+```text
+Base bruta (CSVs / Planilhas Gastrocore1.xlsx)
         |
         v
 E1 Negócio ---> E2 Excel ---> E3 SQL ---> E4 Python
-(problema,       (exploração,   (integração,  (base analítica
- alvo, hipót.)    qualidade)     alvo)         e modelável)
+(problema,       (limpeza,      (integração,  (base analítica
+ alvo, hipót.)    reorganização)  alvo)         e modelável)
                                                   |
                                     +-------------+-------------+
                                     v                           v
@@ -71,49 +71,39 @@ E1 Negócio ---> E2 Excel ---> E3 SQL ---> E4 Python
 | Etapa | Ferramenta | O que entrega | Peso |
 |---|---|---|---|
 | **E1** Negócio | Documento | Problema, perguntas, indicadores, alvo e hipóteses | 10% |
-| **E2** Excel | Excel | Planilha exploratória, tabelas dinâmicas e aba de problemas de qualidade | 10% |
-| **E3** SQL | DuckDB | Consultas comentadas, integração das fontes, cálculo do CMV e criação do alvo | 15% |
+| **E2** Excel | Excel | Planilha tratada e reorganizada (`Planilhas_Gastrocore_Tratadas.xlsx`) e log de limpeza | 10% |
+| **E3** SQL | DuckDB / SQL | Consultas comentadas, integração das fontes, cálculo do CMV e criação do alvo | 15% |
 | **E4** Python | Pandas | Base analítica, base modelável, dicionário de dados e README | 25% |
 | **E5** EDA | Python | Relatório com gráficos comentados, hipóteses avaliadas e limitações | 20% |
 | **E6** Power BI | Power BI | Dashboard com filtros por filial e período, medidas DAX e apresentação | 20% |
 
 ---
 
-## 3. O que os dados mostram
+## 3. Tratamento e reorganização dos dados
 
-Resultados do recorte disponível (4 dias, 4 filiais, 20 linhas de CMV).
+O arquivo **`Planilhas_Gastrocore_Tratadas.xlsx`** consolida a limpeza feita a partir de `Planilhas Gastrocore1.xlsx`, removendo a aba vazia `Tabela dinâmica `, padronizando o nome de `Desperdicio_rdc216`, aplicando filtros/cabeçalho congelado e ordenando as abas em **Resumo → Dimensão → Compras/Estoque (P5) → Operação → Documentação**.
 
-| Indicador | Resultado |
-|---|---|
-| CMV orçado × realizado | R$ 102.025,50 × R$ 109.563,35 |
-| **Desvio de CMV** | **R$ 7.537,85 (7,4% acima do orçado)** |
-| Linhas acima do limite de 10% | 7 de 20 |
-| De onde vem o desvio | **Inteiramente do fator de correção (FC):** em 20 de 20 linhas o FC real superou o da ficha técnica |
-| Perda média no preparo | de 13,5% (ficha técnica) para 19,4% (real) |
-| Concentração | **3 linhas em 20** (alcatra no Recife, acém no Recife, acém em Suape) explicam **51,2%** do desvio |
-| Categoria | Proteína bovina concentra **64,6%** do desvio |
-| Filiais | Recife concentra o dinheiro (62,9%); Suape é a pior em percentual (8,3%) |
-| Resto-ingesto | Suape passa de 35 g/pax em todos os grupos medidos (média de 45,9 g/pax) |
-| Alvo `dia_nao_conforme` | 16 combinações dia × filial × turno, 6 não conformes |
-
-**Três leituras que valem para a decisão**
-
-- **A conta fecha, o rendimento não.** Orçado, realizado e desvio batem em todas as linhas e cada insumo tem um único preço. O problema está em *quanto se perde no preparo*, não em erro de cálculo nem em preço.
-- **Percentual não é prejuízo.** Hortifruti tem o pior fator de correção, mas pesa pouco no caixa; a proteína bovina, com FC menor, concentra o dinheiro. A prioridade se define em **reais**.
-- **Mesmo o que a cozinha chama de "sob controle" desvia.** R$ 1.412 (18,7%) do desvio aparece em linhas declaradas sob controle, o que sugere fichas técnicas otimistas.
+| Ordem | Aba | Linhas | Duplicadas removidas | Principais ajustes |
+|---|---|---|---|---|
+| 1 | `Resumo_Tratamento` | 8 | — | Log executivo com contagem antes/depois e ações por aba |
+| 2 | `Filiais_pe` | 5 | 0 | `trim` em campos textuais; sem nulos ou duplicadas |
+| 3 | `Requisicoes_compras` | 436 | 2 | Unidades padronizadas (`kg`, `gl`, `UND`, `GL` → `KG`/`UN`), `qtd_pendente` negativa corrigida, `data_validade` nula mantida para auditoria e coluna `alerta_ruptura` |
+| 4 | `Estoque_lotes` | 130 | 0 | Unidades padronizadas, `saldo_lote` negativo ajustado para `0` e coluna `alerta_vencido` (`dias_para_vencer < 0`) |
+| 5 | `Processamento_proteinas` | 436 | 2 | Negativos em perdas/aparas convertidos para absoluto; fornecedor/lote nulos preenchidos com `NAO_INFORMADO` |
+| 6 | `Consumo_cmv` | 8.640 | 4 | `qtd_real_kg` negativa convertida para absoluto; sem nulos |
+| 7 | `Cardapios_faturamento` | 2.160 | 2 | `custo_total_realizado_reais` negativo corrigido; 1 nulo preservado |
+| 8 | `Desperdicio_rdc216` | 4.860 | 4 | `peso_kg` negativo corrigido; nulos em `temp_afericao_celsius` preservados (descartes sem aferição) |
+| 9 | `Termometria_rdc216` | 4.140 | 3 | `tempo_rota_min` negativo corrigido; temperaturas negativas preservadas (cadeia fria); nulos preservados |
+| 10 | `Mapa_de_colunas` | 69 | 0 | Documentação de referência das colunas |
 
 ---
 
 ## 4. Por onde agir primeiro
 
-Hipóteses priorizadas pelo impacto em reais, a validar com um período maior de dados.
-
-| Prioridade | Ação sugerida | Por quê |
-|---|---|---|
-| 1 | Padronizar o corte manual da alcatra no Recife | Maior linha de desvio: R$ 1.672 (22,2%) |
-| 2 | Revisar o fator de correção do acém (Recife e Suape) | O acém soma R$ 2.190,75 nas duas filiais, com causas declaradas diferentes em cada uma |
-| 3 | Investigar o processo térmico em Suape | Três das quatro linhas de CMV da filial citam processo térmico; maior resto-ingesto; os dois únicos registros de sobra limpa abaixo de 60 °C |
-| 4 | Recalibrar as fichas técnicas | Todas as linhas com FC real acima do teórico |
+- **Prioridade 1 — Proteínas e rendimento (FC):** auditar desvios entre fator de correção teórico e real, especialmente em cortes de maior impacto financeiro.
+- **Prioridade 2 — Cadeia térmica e desperdício:** monitorar desvios de temperatura, sobra limpa e resto-ingesto por turno e filial.
+- **Prioridade 3 — Compras e ruptura (P5):** acompanhar `alerta_ruptura`, pendências de entrega e lotes próximos/acima do vencimento (`alerta_vencido`).
+- **Prioridade 4 — Governança de chaves:** manter integridade referencial entre `id_filial`, `codigo_erp_unidade` e `unidade_codigo`.
 
 ---
 
@@ -121,95 +111,58 @@ Hipóteses priorizadas pelo impacto em reais, a validar com um período maior de
 
 | # | Decisão | Motivo |
 |---|---|---|
-| 1 | Junções sempre por `id_filial` e data, nunca pelo nome | O CMV grafa "Satelite" e o cadastro "Satélite" |
-| 2 | O desvio de CMV do dia × filial vale para todos os turnos do dia | O arquivo de CMV não tem turno |
-| 3 | Dia × filial sem registro de CMV fica **nulo**, não zero | Ausência de registro não é ausência de desvio |
-| 4 | Alvo pela regra do roteiro, com a coluna `alvo_completo` marcando os casos em que os dois componentes existem | Não esconder a incerteza |
-| 5 | Resto-ingesto em g/pax calculado só a partir das linhas de resto-ingesto | O arquivo grava 0,0 nas linhas de sobra limpa como valor ausente |
-| 6 | Curva ABC: classe A até 80%, B até 95%, C acima | Calculada sobre o **desvio** e sobre o **consumo**, lado a lado |
-| 7 | Tolerância de R$ 0,01 nas conferências aritméticas | Arredondamento |
-| 8 | A base modelável não contém resto-ingesto, desvio de CMV nem custo do desperdício | Evita vazamento do alvo |
-| 9 | Fórmulas de sobra limpa e resto-ingesto conforme a literatura de nutrição; a RDC 216 entra como referência sanitária | A RDC não define essas fórmulas |
-| 10 | Dados sintéticos, se usados, são rotulados e separados dos achados reais | Integridade analítica |
-
-**Quality Gate de CMV.** Dez regras com três níveis de severidade (bloqueante, alerta, informativo). Resultado: nenhuma regra bloqueante falha; o gate foi validado com erros injetados de propósito (valor adulterado, chave inexistente, FC impossível), e cada erro acionou a regra correta.
+| 1 | Junções priorizando chaves estruturadas (`id_filial`, `codigo_erp_unidade` / `unidade_codigo` e data) | Evita falhas por variações de grafia no nome da filial |
+| 2 | Preservar temperaturas negativas em `Termometria_rdc216` | Refrigeração e congelamento legítimos não são erro de sinal |
+| 3 | Preservar nulos de aferição térmica em `Desperdicio_rdc216` quando aplicável | Evita imputação artificial em descartes sem medição |
+| 4 | Criar flags operacionais (`alerta_ruptura`, `alerta_vencido`) em vez de excluir alertas reais | Mantém rastreabilidade para compras e vigilância sanitária |
+| 5 | A base modelável não contém resto-ingesto, desvio de CMV nem custo do desperdício | Evita vazamento do alvo |
+| 6 | Separar auditoria bruta da camada tratada | Garante reprodutibilidade e conferência entre sprints |
 
 ---
 
 ## 6. Estrutura do repositório
 
-```
+```text
 prato-certo/
-├── dados_brutos/        CSVs originais, nunca editados
-├── sql/                 E3_consultas_prato_certo.sql
-├── dados_tratados/      saídas do SQL, base_analitica.csv, base_modelavel.csv
-├── notebooks/           E3_sql, EDA do CMV, E4_preparacao, E5_eda
-├── dashboards/          E6_prato_certo.pbix
-├── relatorios/          E1_compreensao_negocio, E2_exploracao.xlsx, relatório de EDA
+├── dados_brutos/                          # Arquivos originais (não editar)
+├── dados_tratados/                        # Planilhas_Gastrocore_Tratadas.xlsx e CSVs tratados
+├── sql/                                   # Consultas e scripts de integração
+├── notebooks/                             # Notebooks de limpeza, EDA e preparação
+├── dashboards/                            # Arquivos do Power BI (.pbix)
+├── relatorios/                            # Diagnósticos, dicionários e apresentações
 └── README.md
 ```
-
-**Saídas da camada SQL** (`dados_tratados/`)
-
-| Arquivo | Conteúdo |
-|---|---|
-| `E3_alvo_dia_filial_turno.csv` | **Base principal:** resto-ingesto, CMV e alvo no grão dia × filial × turno |
-| `E3_cmv_linha.csv` | CMV por linha: desvio, razão de FC e perdas |
-| `E3_cmv_dia_filial.csv` | Desvio de CMV por dia × filial |
-| `E3_cmv_por_categoria.csv` | Desvio por categoria de insumo |
-| `E3_cmv_por_insumo_abc.csv` | Curva ABC por insumo (desvio e consumo) |
-| `E3_desperdicio_dia_filial_turno.csv` | Desperdício e resto-ingesto por pax |
-| `E3_sobra_limpa_por_motivo.csv` | Ranking da sobra limpa por motivo |
-| `E3_proteinas_perda.csv` | Perda das proteínas contra o limite |
-| `E3_compras_atendimento.csv` | Atendimento e pendências de compras |
 
 ---
 
 ## 7. Como reproduzir
 
-**No Google Colab**
-
-1. Coloque os 5 CSVs em `dados_brutos/` (ou na pasta do Drive indicada em `DATA_RAW`).
-2. Abra `notebooks/E3_sql.ipynb`.
-3. Rode **Ambiente de execução → Reiniciar e executar tudo**.
-4. O notebook gera o arquivo `.sql` e os CSVs na pasta de saída.
-
-**Direto no DuckDB**, a partir da raiz do projeto:
-
-```bash
-mkdir -p dados_tratados
-duckdb -c ".read sql/E3_consultas_prato_certo.sql"
-```
-
-O arquivo `.sql` é autossuficiente: carrega os CSVs, cria as visões, calcula o alvo e exporta os resultados.
+1. Coloque `Planilhas Gastrocore1.xlsx` (ou os CSVs originais) na pasta de entrada configurada no notebook/script.
+2. Execute a etapa de limpeza e reorganização para gerar `Planilhas_Gastrocore_Tratadas.xlsx` (e, se necessário, o recorte `gastrocore_requisicoes_compras_tratado.csv` para a frente P5).
+3. Confira a aba `Resumo_Tratamento` antes de seguir para SQL, modelagem em Python e Power BI.
 
 ---
 
-## 8. Dados de entrada
+## 8. Dados de entrada (base tratada)
 
-| Arquivo | Linhas | Período | Conteúdo |
-|---|---|---|---|
-| `gastrocore_consumo_cmv.csv` | 20 | 01 a 04/03/2026 | CMV orçado e realizado, desvio, FC teórico e real, motivo do desvio |
-| `gastrocore_desperdicio_rdc216.csv` | 30 | 01 a 04/03/2026 | Sobra limpa, resto-ingesto e pré-preparo, com pax, turno e temperatura |
-| `gastrocore_filiais_pe.csv` | 5 | n/a | Cadastro de filiais |
-| `gastrocore_processamento_proteinas.csv` | 18 | 02 a 14/11/2026 | Perda e fator de correção por proteína |
-| `gastrocore_requisicoes_compras.csv` | 18 | 02 a 13/11/2026 | Compras, estoque e pendências |
+| Aba / Fonte | Linhas | Colunas | Período de referência | Conteúdo |
+|---|---|---|---|---|
+| `Filiais_pe` | 5 | 15 | n/a | Cadastro e parâmetros das filiais em PE |
+| `Requisicoes_compras` | 436 | 20 | 2026-06-18 a 2026-12-14 | Requisições, saldos, pendências, valores e `alerta_ruptura` |
+| `Estoque_lotes` | 130 | 19 | 2026-11-15 a 2026-12-04 | Lotes, validade, saldos e `alerta_vencido` |
+| `Processamento_proteinas` | 436 | 19 | 2026-06-18 a 2026-12-14 | Perdas, aparas e fator de correção por proteína |
+| `Consumo_cmv` | 8.640 | 21 | 2026-06-18 a 2026-12-14 | CMV orçado × realizado, desvios e curva ABC |
+| `Cardapios_faturamento` | 2.160 | 22 | 2026-06-18 a 2026-12-14 | Cardápios, pax, faturamento e margem |
+| `Desperdicio_rdc216` | 4.860 | 20 | 2026-06-18 a 2026-12-14 | Descarte, sobra limpa, resto-ingesto e RDC 216 |
+| `Termometria_rdc216` | 4.140 | 15 | 2026-06-18 a 2026-12-14 | Aferições térmicas e conformidade |
 
 ---
 
 ## 9. Limitações e cuidados
 
-Os resultados são **descritivos e preliminares**. O que condiciona a leitura:
-
-- **Amostra pequena:** 4 dias e 16 linhas no grão do alvo. Todo resultado informa o *n*.
-- **Dia da semana:** 7 das 16 linhas caem num domingo, então não há conclusão por dia da semana.
-- **Fontes que não se ligam:** proteínas e compras usam outro código de unidade e outro mês.
-- **CMV sem turno, pax e faturamento:** CMV por comensal e margem dependem de regra adicional.
-- **Sem cardápio:** o erro de pax (previsto × real) não é calculável.
-- **Sem nome da preparação** no desperdício: o ranking usa o motivo declarado.
-- **Motivos de desvio** são autodeclarados pela operação, não auditados.
-- **Sem dados de fornecedor:** não há análise de desempenho de fornecedor.
-- **Padrão atípico:** FC real acima do teórico em 100% das linhas pode refletir fichas técnicas otimistas ou viés dos dados.
+- **Registros nulos residuais:** campos como `data_validade` em compras (2 linhas) e `temp_afericao_celsius` em desperdício/termometria exigem validação operacional antes de regras automáticas.
+- **Motivos autodeclarados:** justificativas de desvio e descarte dependem de auditoria de processo.
+- **Dados sintéticos:** se utilizados em testes de volume ou previsão, devem ficar rotulados e separados dos achados reais.
 
 ---
 
