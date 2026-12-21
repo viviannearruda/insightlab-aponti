@@ -1,0 +1,6 @@
+id_filial,sigla_filial,codigo_unidade,nome_unidade,cidade,uf,regiao,tipologia,tipo_operacao,papel_operacional,codigo_erp_unidade,capacidade_refeicoes_dia,meta_cmv_percentual,meta_cmv_fracao,preco_contrato_pax_reais,recebe_transporte_hotbox,status_operacional,responsavel_nome,responsavel_crn
+1,REC,FIL-REC-01,Cozinha Central Recife Antigo,Recife,PE,Metropolitana do Recife,industrial,Cozinha Central (Producao & Distribuicao),Cozinha Central,IND-01,4500,32.5,0.325,14.5,False,Ativa,Dra. Mariana Albuquerque,CRN-6 4521
+2,SUA,FIL-SUA-02,Cozinha Satelite Complexo Suape,Ipojuca,PE,Litoral Sul,industrial,Cozinha Satelite (Termofinalizacao),Cozinha Satelite,IND-01,3200,34.0,0.34,14.5,True,Ativa,Dra. Camila Cavalcanti,CRN-6 7812
+3,CAR,FIL-CAR-03,Unidade Polo Caruaru,Caruaru,PE,Agreste Central,escolar,Producao Local Mista,Producao Local Mista,ESC-03,2800,33.0,0.33,12.8,False,Ativa,Dr. Rodrigo Bezerra,CRN-6 9340
+4,PET,FIL-PET-04,Unidade Vale Petrolina,Petrolina,PE,Sertao do Sao Francisco,hospitalar,Producao Local Hospitalar/Corporativa,Producao Local Hospitalar/Corporativa,HOSP-02,2100,35.0,0.35,18.9,False,Ativa,Dra. Larissa Vasconcelos,CRN-6 6129
+5,VIT,FIL-VIT-05,Refeitorio Industrial Vitoria,Vitoria de Santo Antao,PE,Zona da Mata,industrial,Refeitorio Satelite (Regeneracao),Refeitorio Satelite,IND-01,1400,33.5,0.335,14.5,True,Ativa,Dra. Juliana Mendes,CRN-6 8841
