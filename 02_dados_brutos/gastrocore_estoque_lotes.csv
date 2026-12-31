@@ -1,0 +1,131 @@
+id_lote,id_filial,codigo_erp_unidade,nome_filial,categoria_item,nome_item,unidade_medida,capacidade_embalagem_desc,lote,fornecedor,data_recebimento,data_validade,dias_para_vencer,saldo_lote,estoque_minimo,custo_unitario_reais,valor_total_lote_reais,status_estoque
+EST-0001,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-101-A,Frigorifico Sertao Norte,2026-12-04,2027-01-12,29,66.00,60.0,18.90,1247.40,normal
+EST-0002,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-101-B,Frigorifico Sertao Norte,2026-11-27,2027-02-06,54,81.00,60.0,18.90,1530.90,normal
+EST-0003,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-102-A,Frigorifico Sertao Norte,2026-12-03,2026-12-17,3,55.00,50.0,32.90,1809.50,vencendo
+EST-0004,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-102-B,Frigorifico Sertao Norte,2026-11-26,2027-02-15,63,25.00,50.0,32.90,822.50,baixo
+EST-0005,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-103-A,Frigorifico Sertao Norte,2026-12-02,2027-01-30,47,49.50,45.0,13.40,663.30,normal
+EST-0006,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-103-B,Frigorifico Sertao Norte,2026-11-25,2027-02-24,72,60.75,45.0,13.40,814.05,normal
+EST-0007,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-104-A,Frigorifico Sertao Norte,2026-12-01,2027-02-08,56,44.00,40.0,21.50,946.00,normal
+EST-0008,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-104-B,Frigorifico Sertao Norte,2026-11-24,2027-03-05,81,54.00,40.0,21.50,1161.00,normal
+EST-0009,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-105-A,Frigorifico Sertao Norte,2026-11-30,2026-10-31,65,27.50,25.0,40.90,1124.75,normal
+EST-0010,1,IND-01,Cozinha Central Recife Antigo,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-105-B,Frigorifico Sertao Norte,2026-11-23,2027-03-14,90,33.75,25.0,40.90,1380.38,normal
+EST-0011,1,IND-01,Cozinha Central Recife Antigo,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-106-A,Atacadao FoodService PE,2026-11-29,2027-02-26,74,132.00,120.0,6.10,805.20,normal
+EST-0012,1,IND-01,Cozinha Central Recife Antigo,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-106-B,Atacadao FoodService PE,2026-11-22,2027-03-23,99,162.00,120.0,6.10,988.20,normal
+EST-0013,1,IND-01,Cozinha Central Recife Antigo,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-107-A,Atacadao FoodService PE,2026-11-28,2027-03-07,83,88.00,80.0,7.60,668.80,normal
+EST-0014,1,IND-01,Cozinha Central Recife Antigo,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-107-B,Atacadao FoodService PE,2026-11-21,2027-04-01,108,108.00,80.0,7.60,820.80,normal
+EST-0015,1,IND-01,Cozinha Central Recife Antigo,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-108-A,Atacadao FoodService PE,2026-11-27,2027-03-16,92,55.00,50.0,4.45,244.75,normal
+EST-0016,1,IND-01,Cozinha Central Recife Antigo,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-108-B,Atacadao FoodService PE,2026-11-20,2027-04-10,117,67.50,50.0,4.45,300.38,normal
+EST-0017,1,IND-01,Cozinha Central Recife Antigo,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-109-A,Atacadao FoodService PE,2026-11-26,2027-03-25,101,38.50,35.0,6.80,261.80,normal
+EST-0018,1,IND-01,Cozinha Central Recife Antigo,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-109-B,Atacadao FoodService PE,2026-11-19,2027-04-19,126,47.25,35.0,6.80,321.30,normal
+EST-0019,1,IND-01,Cozinha Central Recife Antigo,SECOS,Azeite Composto,UN,Frasco 500ml,L26-110-A,Atacadao FoodService PE,2026-11-25,2026-12-13,-1,6.60,6.0,89.00,587.40,vencido
+EST-0020,1,IND-01,Cozinha Central Recife Antigo,SECOS,Azeite Composto,GL,Galao 5L,L26-110-B,Atacadao FoodService PE,2026-11-18,2027-04-28,135,8.10,6.0,89.00,720.90,normal
+EST-0021,1,IND-01,Cozinha Central Recife Antigo,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-111-A,Atacadao FoodService PE,2026-11-24,2027-04-12,119,19.80,18.0,11.90,235.62,normal
+EST-0022,1,IND-01,Cozinha Central Recife Antigo,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-111-B,Atacadao FoodService PE,2026-11-17,2027-01-07,24,-4.50,18.0,11.90,289.17,normal
+EST-0023,1,IND-01,Cozinha Central Recife Antigo,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-112-A,Atacadao FoodService PE,2026-11-23,2027-04-21,128,11.00,10.0,18.50,203.50,normal
+EST-0024,1,IND-01,Cozinha Central Recife Antigo,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-112-B,Atacadao FoodService PE,2026-11-16,2027-01-16,33,13.50,10.0,18.50,249.75,normal
+EST-0025,1,IND-01,Cozinha Central Recife Antigo,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-113-A,Atacadao FoodService PE,2026-11-22,2026-12-10,-4,26.40,24.0,12.20,322.08,vencido
+EST-0026,1,IND-01,Cozinha Central Recife Antigo,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-113-B,Atacadao FoodService PE,2026-11-15,2027-01-25,42,32.40,24.0,12.20,395.28,normal
+EST-0027,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-201-A,Frigorifico Sertao Norte,2026-12-04,2027-01-23,40,66.00,60.0,18.90,1247.40,normal
+EST-0028,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-201-B,Frigorifico Sertao Norte,2026-11-27,2027-02-17,65,81.00,60.0,18.90,1530.90,normal
+EST-0029,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-202-A,Frigorifico Sertao Norte,2026-12-03,2026-12-10,-4,55.00,50.0,32.90,1809.50,vencido
+EST-0030,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-202-B,Frigorifico Sertao Norte,2026-11-26,2027-02-26,74,67.50,50.0,32.90,2220.75,normal
+EST-0031,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-203-A,Frigorifico Sertao Norte,2026-12-02,2027-02-10,58,49.50,45.0,13.40,663.30,normal
+EST-0032,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-203-B,Frigorifico Sertao Norte,2026-11-25,2027-03-07,83,60.75,45.0,13.40,814.05,normal
+EST-0033,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-204-A,Frigorifico Sertao Norte,2026-12-01,2027-02-19,67,44.00,40.0,21.50,946.00,normal
+EST-0034,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-204-B,Frigorifico Sertao Norte,2026-11-24,2027-03-16,92,54.00,40.0,21.50,1161.00,normal
+EST-0035,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-205-A,Frigorifico Sertao Norte,2026-11-30,2026-12-15,1,27.50,25.0,40.90,1124.75,vencendo
+EST-0036,2,IND-01,Cozinha Satelite Complexo Suape,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-205-B,Frigorifico Sertao Norte,2026-11-23,2027-03-25,101,16.25,25.0,40.90,664.63,baixo
+EST-0037,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-206-A,Atacadao FoodService PE,2026-11-29,2027-03-09,85,132.00,120.0,6.10,805.20,normal
+EST-0038,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Arroz Parboilizado 1kg,UND,Fardo 30kg,L26-206-B,Atacadao FoodService PE,2026-11-22,2027-04-03,110,162.00,120.0,6.10,988.20,normal
+EST-0039,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-207-A,Atacadao FoodService PE,2026-11-28,2027-03-18,94,88.00,80.0,7.60,668.80,normal
+EST-0040,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-207-B,Atacadao FoodService PE,2026-11-21,2027-04-12,119,108.00,80.0,7.60,820.80,normal
+EST-0041,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-208-A,Atacadao FoodService PE,2026-11-27,2026-12-18,4,55.00,50.0,4.45,244.75,vencendo
+EST-0042,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-208-B,Atacadao FoodService PE,2026-11-20,2027-04-21,128,17.50,50.0,4.45,77.88,baixo
+EST-0043,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-209-A,Atacadao FoodService PE,2026-11-26,2027-04-05,112,38.50,35.0,6.80,261.80,normal
+EST-0044,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-209-B,Atacadao FoodService PE,2026-11-19,2027-04-30,137,47.25,35.0,6.80,321.30,normal
+EST-0045,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Azeite Composto,GL,Galao 5L,L26-210-A,Atacadao FoodService PE,2026-11-25,2027-04-14,121,6.60,6.0,89.00,587.40,normal
+EST-0046,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Azeite Composto,GL,Galao 5L,L26-210-B,Atacadao FoodService PE,2026-11-18,2027-01-09,26,8.10,6.0,89.00,720.90,normal
+EST-0047,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-211-A,Atacadao FoodService PE,2026-11-24,2026-12-15,1,19.80,18.0,11.90,235.62,vencendo
+EST-0048,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-211-B,Atacadao FoodService PE,2026-11-17,2027-01-18,35,9.00,18.0,11.90,107.10,baixo
+EST-0049,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-212-A,Atacadao FoodService PE,2026-11-23,2027-01-02,19,11.00,10.0,18.50,203.50,normal
+EST-0050,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-212-B,Atacadao FoodService PE,2026-11-16,2027-01-27,44,13.50,10.0,18.50,249.75,normal
+EST-0051,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-213-A,Atacadao FoodService PE,2026-11-22,2027-01-11,28,26.40,24.0,12.20,322.08,normal
+EST-0052,2,IND-01,Cozinha Satelite Complexo Suape,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-213-B,Atacadao FoodService PE,2026-11-15,2027-02-05,53,32.40,24.0,12.20,395.28,normal
+EST-0053,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-301-A,Frigorifico Sertao Norte,2026-12-04,2027-02-03,51,66.00,60.0,18.90,1247.40,normal
+EST-0054,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-301-B,Frigorifico Sertao Norte,2026-11-27,2027-02-28,76,81.00,60.0,18.90,1530.90,normal
+EST-0055,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-302-A,Frigorifico Sertao Norte,2026-12-03,2027-02-12,60,55.00,50.0,32.90,1809.50,normal
+EST-0056,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-302-B,Frigorifico Sertao Norte,2026-11-26,2027-03-09,85,67.50,50.0,32.90,2220.75,normal
+EST-0057,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-303-A,Frigorifico Sertao Norte,2026-12-02,2027-02-21,69,49.50,45.0,13.40,663.30,normal
+EST-0058,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-303-B,Frigorifico Sertao Norte,2026-11-25,2027-03-18,94,60.75,45.0,13.40,814.05,normal
+EST-0059,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-304-A,Frigorifico Sertao Norte,2026-12-01,2027-03-02,78,44.00,40.0,21.50,946.00,normal
+EST-0060,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-304-B,Frigorifico Sertao Norte,2026-11-24,2027-03-27,103,54.00,40.0,21.50,1161.00,normal
+EST-0061,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-305-A,Frigorifico Sertao Norte,2026-11-30,2027-03-11,87,27.50,25.0,40.90,1124.75,normal
+EST-0062,3,ESC-03,Unidade Polo Caruaru,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-305-B,Frigorifico Sertao Norte,2026-11-23,2027-04-05,112,33.75,25.0,40.90,1380.38,normal
+EST-0063,3,ESC-03,Unidade Polo Caruaru,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-306-A,Atacadao FoodService PE,2026-11-29,2027-03-20,96,132.00,120.0,6.10,805.20,normal
+EST-0064,3,ESC-03,Unidade Polo Caruaru,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-306-B,Atacadao FoodService PE,2026-11-22,2027-04-14,121,162.00,120.0,6.10,988.20,normal
+EST-0065,3,ESC-03,Unidade Polo Caruaru,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-307-A,Atacadao FoodService PE,2026-11-28,2027-03-29,105,88.00,80.0,7.60,668.80,normal
+EST-0066,3,ESC-03,Unidade Polo Caruaru,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-307-B,Atacadao FoodService PE,2026-11-21,2027-04-23,130,108.00,80.0,7.60,820.80,normal
+EST-0067,3,ESC-03,Unidade Polo Caruaru,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-308-A,Atacadao FoodService PE,2026-11-27,2026-12-13,-1,55.00,50.0,4.45,244.75,vencido
+EST-0068,3,ESC-03,Unidade Polo Caruaru,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-308-B,Atacadao FoodService PE,2026-11-20,2027-01-02,19,67.50,50.0,4.45,300.38,normal
+EST-0069,3,ESC-03,Unidade Polo Caruaru,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-309-A,Atacadao FoodService PE,2026-11-26,2027-04-16,123,38.50,35.0,6.80,261.80,normal
+EST-0070,3,ESC-03,Unidade Polo Caruaru,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-309-B,Atacadao FoodService PE,2026-11-19,2027-01-11,28,47.25,35.0,6.80,321.30,normal
+EST-0071,3,ESC-03,Unidade Polo Caruaru,SECOS,Azeite Composto,GL,Galao 5L,L26-310-A,Atacadao FoodService PE,2026-11-25,2027-04-25,132,6.60,6.0,89.00,587.40,normal
+EST-0072,3,ESC-03,Unidade Polo Caruaru,SECOS,Azeite Composto,GL,Galao 5L,L26-310-B,Atacadao FoodService PE,2026-11-18,2027-01-20,37,8.10,6.0,89.00,720.90,normal
+EST-0073,3,ESC-03,Unidade Polo Caruaru,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-311-A,Atacadao FoodService PE,2026-11-24,2026-12-10,-4,19.80,18.0,11.90,235.62,vencido
+EST-0074,3,ESC-03,Unidade Polo Caruaru,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-311-B,Atacadao FoodService PE,2026-11-17,2027-01-29,46,24.30,18.0,11.90,289.17,normal
+EST-0075,3,ESC-03,Unidade Polo Caruaru,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-312-A,Atacadao FoodService PE,2026-11-23,2026-10-24,30,11.00,10.0,18.50,203.50,normal
+EST-0076,3,ESC-03,Unidade Polo Caruaru,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-312-B,Atacadao FoodService PE,2026-11-16,2027-02-07,55,13.50,10.0,18.50,249.75,normal
+EST-0077,3,ESC-03,Unidade Polo Caruaru,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-313-A,Atacadao FoodService PE,2026-11-22,2027-01-22,39,26.40,24.0,12.20,322.08,normal
+EST-0078,3,ESC-03,Unidade Polo Caruaru,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-313-B,Atacadao FoodService PE,2026-11-15,2027-02-16,64,32.40,24.0,12.20,395.28,normal
+EST-0079,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-401-A,Frigorifico Sertao Norte,2026-12-04,2027-02-14,62,66.00,60.0,18.90,1247.40,normal
+EST-0080,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-401-B,Frigorifico Sertao Norte,2026-11-27,2027-03-11,87,81.00,60.0,18.90,1530.90,normal
+EST-0081,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-402-A,Frigorifico Sertao Norte,2026-12-03,2027-02-23,71,55.00,50.0,32.90,1809.50,normal
+EST-0082,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-402-B,Frigorifico Sertao Norte,2026-11-26,2027-03-20,96,67.50,50.0,32.90,2220.75,normal
+EST-0083,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-403-A,Frigorifico Sertao Norte,2026-12-02,2026-12-15,1,49.50,45.0,13.40,663.30,vencendo
+EST-0084,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-403-B,Frigorifico Sertao Norte,2026-11-25,2027-03-29,105,29.25,45.0,13.40,391.95,baixo
+EST-0085,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-404-A,Frigorifico Sertao Norte,2026-12-01,2027-03-13,89,44.00,40.0,21.50,946.00,normal
+EST-0086,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-404-B,Frigorifico Sertao Norte,2026-11-24,2027-04-07,114,54.00,40.0,21.50,1161.00,normal
+EST-0087,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-405-A,Frigorifico Sertao Norte,2026-11-30,2027-03-22,98,27.50,25.0,40.90,1124.75,normal
+EST-0088,4,HOSP-02,Unidade Vale Petrolina,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-405-B,Frigorifico Sertao Norte,2026-11-23,2027-04-16,123,33.75,25.0,40.90,1380.38,normal
+EST-0089,4,HOSP-02,Unidade Vale Petrolina,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-406-A,Atacadao FoodService PE,2026-11-29,2026-12-18,4,132.00,120.0,6.10,805.20,vencendo
+EST-0090,4,HOSP-02,Unidade Vale Petrolina,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-406-B,Atacadao FoodService PE,2026-11-22,2027-04-25,132,42.00,120.0,6.10,256.20,baixo
+EST-0091,4,HOSP-02,Unidade Vale Petrolina,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-407-A,Atacadao FoodService PE,2026-11-28,2027-04-09,116,88.00,80.0,7.60,668.80,normal
+EST-0092,4,HOSP-02,Unidade Vale Petrolina,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-407-B,Atacadao FoodService PE,2026-11-21,2027-01-04,21,108.00,80.0,7.60,820.80,normal
+EST-0093,4,HOSP-02,Unidade Vale Petrolina,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-408-A,Atacadao FoodService PE,2026-11-27,2027-04-18,125,55.00,50.0,4.45,244.75,normal
+EST-0094,4,HOSP-02,Unidade Vale Petrolina,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-408-B,Atacadao FoodService PE,2026-11-20,2027-01-13,30,67.50,50.0,4.45,300.38,normal
+EST-0095,4,HOSP-02,Unidade Vale Petrolina,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-409-A,Atacadao FoodService PE,2026-11-26,2026-12-15,1,38.50,35.0,6.80,261.80,vencendo
+EST-0096,4,HOSP-02,Unidade Vale Petrolina,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-409-B,Atacadao FoodService PE,2026-11-19,2027-01-22,39,17.50,35.0,6.80,119.00,baixo
+EST-0097,4,HOSP-02,Unidade Vale Petrolina,SECOS,Azeite Composto,GL,Galao 5L,L26-410-A,Atacadao FoodService PE,2026-11-25,2027-01-06,23,-12.00,6.0,89.00,587.40,normal
+EST-0098,4,HOSP-02,Unidade Vale Petrolina,SECOS,Azeite Composto,GL,Galao 5L,L26-410-B,Atacadao FoodService PE,2026-11-18,2027-01-31,48,8.10,6.0,89.00,720.90,normal
+EST-0099,4,HOSP-02,Unidade Vale Petrolina,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-411-A,Atacadao FoodService PE,2026-11-24,2027-01-15,32,19.80,18.0,11.90,235.62,normal
+EST-0100,4,HOSP-02,Unidade Vale Petrolina,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-411-B,Atacadao FoodService PE,2026-11-17,2027-02-09,57,24.30,18.0,11.90,289.17,normal
+EST-0101,4,HOSP-02,Unidade Vale Petrolina,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-412-A,Atacadao FoodService PE,2026-11-23,2027-01-24,41,11.00,10.0,18.50,203.50,normal
+EST-0102,4,HOSP-02,Unidade Vale Petrolina,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-412-B,Atacadao FoodService PE,2026-11-16,2027-02-18,66,13.50,10.0,18.50,249.75,normal
+EST-0103,4,HOSP-02,Unidade Vale Petrolina,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-413-A,Atacadao FoodService PE,2026-11-22,2027-02-02,50,26.40,24.0,12.20,322.08,normal
+EST-0104,4,HOSP-02,Unidade Vale Petrolina,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-413-B,Atacadao FoodService PE,2026-11-15,2027-02-27,75,32.40,24.0,12.20,395.28,normal
+EST-0105,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-501-A,Frigorifico Sertao Norte,2026-12-04,2027-02-25,73,66.00,60.0,18.90,1247.40,normal
+EST-0106,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,File de Frango Congelado,KG,Caixa 20kg,L26-501-B,Frigorifico Sertao Norte,2026-11-27,2027-03-22,98,81.00,60.0,18.90,1530.90,normal
+EST-0107,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-502-A,Frigorifico Sertao Norte,2026-12-03,2027-03-06,82,55.00,50.0,32.90,1809.50,normal
+EST-0108,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Acem Bovino Congelado,KG,Caixa 20kg,L26-502-B,Frigorifico Sertao Norte,2026-11-26,2027-03-31,107,67.50,50.0,32.90,2220.75,normal
+EST-0109,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-503-A,Frigorifico Sertao Norte,2026-12-02,2027-03-15,91,49.50,45.0,13.40,663.30,normal
+EST-0110,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Coxa com Sobrecoxa,KG,Caixa 20kg,L26-503-B,Frigorifico Sertao Norte,2026-11-25,2027-04-09,116,60.75,45.0,13.40,814.05,normal
+EST-0111,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-504-A,Frigorifico Sertao Norte,2026-12-01,2027-03-24,100,44.00,40.0,21.50,946.00,normal
+EST-0112,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Carne Moida Congelada,KG,Pacote 5kg,L26-504-B,Frigorifico Sertao Norte,2026-11-24,2027-04-18,125,54.00,40.0,21.50,1161.00,normal
+EST-0113,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Charque Dianteira,kg,Peca Vacuo 5kg,L26-505-A,Frigorifico Sertao Norte,2026-11-30,2027-04-02,109,27.50,25.0,40.90,1124.75,normal
+EST-0114,5,IND-01,Refeitorio Industrial Vitoria,PROTEINAS,Charque Dianteira,KG,Peca Vacuo 5kg,L26-505-B,Frigorifico Sertao Norte,2026-11-23,2027-04-27,134,33.75,25.0,40.90,1380.38,normal
+EST-0115,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-506-A,Atacadao FoodService PE,2026-11-29,2026-12-13,-1,132.00,120.0,6.10,805.20,vencido
+EST-0116,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Arroz Parboilizado 1kg,KG,Fardo 30kg,L26-506-B,Atacadao FoodService PE,2026-11-22,2027-01-06,23,162.00,120.0,6.10,988.20,normal
+EST-0117,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-507-A,Atacadao FoodService PE,2026-11-28,2027-04-20,127,88.00,80.0,7.60,668.80,normal
+EST-0118,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Feijao Carioca,KG,Fardo 30kg,L26-507-B,Atacadao FoodService PE,2026-11-21,2027-01-15,32,108.00,80.0,7.60,820.80,normal
+EST-0119,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-508-A,Atacadao FoodService PE,2026-11-27,2027-04-29,136,55.00,50.0,4.45,244.75,normal
+EST-0120,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Acucar Cristal 1kg,KG,Fardo 30kg,L26-508-B,Atacadao FoodService PE,2026-11-20,2027-01-24,41,67.50,50.0,4.45,300.38,normal
+EST-0121,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-509-A,Atacadao FoodService PE,2026-11-26,2026-12-10,-4,38.50,35.0,6.80,261.80,vencido
+EST-0122,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Farinha de Mandioca,KG,Saca 25kg,L26-509-B,Atacadao FoodService PE,2026-11-19,2027-02-02,50,47.25,35.0,6.80,321.30,normal
+EST-0123,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Azeite Composto,GL,Galao 5L,L26-510-A,Atacadao FoodService PE,2026-11-25,2027-01-17,34,6.60,6.0,89.00,587.40,normal
+EST-0124,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Azeite Composto,GL,Galao 5L,L26-510-B,Atacadao FoodService PE,2026-11-18,2027-02-11,59,8.10,6.0,89.00,720.90,normal
+EST-0125,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-511-A,Atacadao FoodService PE,2026-11-24,2027-01-26,43,19.80,18.0,11.90,235.62,normal
+EST-0126,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Extrato de Tomate 1kg,UN,Sache/Lata 1kg,L26-511-B,Atacadao FoodService PE,2026-11-17,2027-02-20,68,24.30,18.0,11.90,289.17,normal
+EST-0127,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-512-A,Atacadao FoodService PE,2026-11-23,2026-12-19,5,11.00,10.0,18.50,203.50,vencendo
+EST-0128,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Caldo de Galinha 1kg,UN,Pote 1kg,L26-512-B,Atacadao FoodService PE,2026-11-16,2027-03-01,77,6.50,10.0,18.50,120.25,baixo
+EST-0129,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-513-A,Atacadao FoodService PE,2026-11-22,2027-02-13,61,26.40,24.0,12.20,322.08,normal
+EST-0130,5,IND-01,Refeitorio Industrial Vitoria,SECOS,Cafe Tradicional 250g,UN,Pacote 250g,L26-513-B,Atacadao FoodService PE,2026-11-15,2027-03-10,86,32.40,24.0,12.20,395.28,normal
